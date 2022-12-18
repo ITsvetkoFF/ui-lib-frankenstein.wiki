@@ -43,3 +43,38 @@ npm install
 npm run storybook # to see 4 cases in storybook
 npm run build ## to see build size of selected choice (please edit `App.tsx` including only one option at a time)
 ```
+
+
+## Description of options to compare
+
+_notes:_
+_- contestants are subjective, but based on popularity_
+_- Examples are not adjusted to one style to see default options libraries can suggest_
+_- Comparison is based on `Slider` component and definitely not exhaustive_
+
+### 1. Radix-UI
+
+Build size 
+
+<img width="477" alt="image" src="https://user-images.githubusercontent.com/7273003/208296081-6bb3c7ca-07b2-461b-94b2-bf678b887c18.png">
+
+
+### 2. MUI
+
+Build size
+
+<img width="480" alt="image" src="https://user-images.githubusercontent.com/7273003/208296141-5c08e16f-280c-45c3-830a-3022a8a61337.png">
+
+### 3. Tailwind Elements
+
+Build size
+
+<img width="488" alt="image" src="https://user-images.githubusercontent.com/7273003/208296168-da745732-0bbb-41ae-a95d-f32efba59528.png">
+
+### 4. Custom lib for Slider only (`react-slider`)
+
+Build size
+
+<img width="481" alt="image" src="https://user-images.githubusercontent.com/7273003/208296205-72243821-7db2-4ad6-8ce4-0eb986d52c09.png">
+
+
