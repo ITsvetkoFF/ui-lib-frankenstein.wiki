@@ -35,3 +35,11 @@ There are several things that lib creator should think about:
 
 <img width="886" alt="image" src="https://user-images.githubusercontent.com/7273003/208295756-d6f7786c-d358-4234-9747-0bab5b0ac436.png">
 
+
+### 2. Check this repo and compare 4 options
+
+```bash
+npm install
+npm run storybook # to see 4 cases in storybook
+npm run build ## to see build size of selected choice (please edit `App.tsx` including only one option at a time)
+```
