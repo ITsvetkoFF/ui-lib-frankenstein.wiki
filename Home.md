@@ -26,3 +26,12 @@ There are several things that lib creator should think about:
 <img width="1357" alt="image" src="https://user-images.githubusercontent.com/7273003/208292147-f77ec5b7-e119-4905-a309-bf0790dddcfe.png">
 
 (and this list does not include several really nice options!)
+
+## How to approach ui library choice?
+
+### 1. Watch awesome intro about UI Libraries from Theo 
+
+[Video link](https://www.youtube.com/watch?v=CQuTF-bkOgc&t=157s&ab_channel=Theo-t3%E2%80%A4gg)
+
+<img width="886" alt="image" src="https://user-images.githubusercontent.com/7273003/208295756-d6f7786c-d358-4234-9747-0bab5b0ac436.png">
+
