@@ -17,6 +17,7 @@ There are several things that lib creator should think about:
 - Z-indexes (example: modal on top of opened dropdown)
 - Design system overall (consistent fonts, colors etc.)
 - How to release this library for multiple consumers (several sub-projects)
+- Handling layout change on resize and on scroll
 
 ## Choosing UI library is hard!
 
