@@ -54,6 +54,8 @@ _- Comparison is based on `Slider` component and definitely not exhaustive_
 
 ### 1. Radix-UI
 
+<img width="219" alt="image" src="https://user-images.githubusercontent.com/7273003/208296338-f8ced336-92f8-431a-9807-43e807a3ba95.png">
+
 Build size 
 
 <img width="477" alt="image" src="https://user-images.githubusercontent.com/7273003/208296081-6bb3c7ca-07b2-461b-94b2-bf678b887c18.png">
@@ -61,17 +63,23 @@ Build size
 
 ### 2. MUI
 
+<img width="291" alt="image" src="https://user-images.githubusercontent.com/7273003/208296345-52ca5350-ac89-45d5-99d0-2d07ae798bf3.png">
+
 Build size
 
 <img width="480" alt="image" src="https://user-images.githubusercontent.com/7273003/208296141-5c08e16f-280c-45c3-830a-3022a8a61337.png">
 
 ### 3. Tailwind Elements
 
+<img width="153" alt="image" src="https://user-images.githubusercontent.com/7273003/208296356-d62f3767-a7c4-44f6-ab30-94df539d628e.png">
+
 Build size
 
 <img width="488" alt="image" src="https://user-images.githubusercontent.com/7273003/208296168-da745732-0bbb-41ae-a95d-f32efba59528.png">
 
 ### 4. Custom lib for Slider only (`react-slider`)
+
+<img width="291" alt="image" src="https://user-images.githubusercontent.com/7273003/208296372-66485c63-e30f-466e-8ba4-7c5de05a55e6.png">
 
 Build size
 
