@@ -1,4 +1,4 @@
-# UI Libs plan
+# UI Libs learning plan
 
 Usually in larger projects people are separating UI components to a folder/package called `ui`. These components become a part of design system and can be developed, tested and even released separately while being consumed by multiple features/projects.
 
