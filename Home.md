@@ -14,4 +14,6 @@ There are several things that lib creator should think about:
 - DX (dev. experience) - nice API of components
 - Accessibility compliance (example of the [doc for slider](https://w3c.github.io/aria/#slider))
 - Keyboard navigation (also part of accessibility)
-- 
+- Z-indexes (example: modal on top of opened dropdown)
+- Design system overall (consistent fonts, colors etc.)
+- How to release this library for multiple consumers (several sub-projects)
