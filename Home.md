@@ -17,3 +17,11 @@ There are several things that lib creator should think about:
 - Z-indexes (example: modal on top of opened dropdown)
 - Design system overall (consistent fonts, colors etc.)
 - How to release this library for multiple consumers (several sub-projects)
+
+## Choosing UI library is hard!
+
+[Example of a service](https://component.gallery/components/select/) that allows to choose select library for you 
+
+<img width="1357" alt="image" src="https://user-images.githubusercontent.com/7273003/208292147-f77ec5b7-e119-4905-a309-bf0790dddcfe.png">
+
+(and this list does not include several really nice options!)
