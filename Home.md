@@ -1,7 +1,17 @@
 # UI Libs plan
 
+Usually in larger projects people are separating UI components to a folder/package called `ui`. These components become a part of design system and can be developed, tested and even released separately while being consumed by multiple features/projects.
+
 ## Writing UI lib is hard!
 
 Example is a [slider](https://github.com/radix-ui/primitives/blob/main/packages/react/slider/src/Slider.tsx) code from Radix UI. This is without styles. And please note all those dependencies
 
 <img width="220" alt="image" src="https://user-images.githubusercontent.com/7273003/208291475-eca5136b-d987-4e17-8675-2183be9fe295.png">
+
+Why is it hard?
+
+There are several things that lib creator should think about:
+- DX (dev. experience) - nice API of components
+- Accessibility compliance (example of the [doc for slider](https://w3c.github.io/aria/#slider))
+- Keyboard navigation (also part of accessibility)
+- 
